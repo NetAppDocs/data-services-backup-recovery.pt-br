@@ -59,7 +59,7 @@ Se você já tiver um agente do Console implantado na sua VNet do Azure ou em su
 
 Caso contrário, você precisará criar um agente de console em um desses locais para fazer backup de dados do ONTAP no armazenamento de Blobs do Azure.  Você não pode usar um agente do Console implantado em outro provedor de nuvem.
 
-Para fazer backup no Azure Blob storage no Azure China (21Vianet), você deve implantar o agente do Console em uma região do Azure China no modo padrão. Um agente do Console instalado em suas instalações, em uma região comercial do Azure ou no Azure Government não pode fazer backup no Azure China.
+Para fazer backup no Azure Blob storage no Azure China (21Vianet), você deve implantar o Console agent na região China North 3 no modo padrão. Um Console agent que você instalou em suas instalações, em uma região comercial do Azure ou no Azure Government não pode fazer backup no Azure China.
 
 * https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["Saiba mais sobre os agentes do Console"^]
 * https://docs.netapp.com/us-en/console-setup-admin/task-quick-start-connector-azure.html["Instalar um agente de console no Azure"^]
@@ -186,7 +186,7 @@ Você precisará verificar os requisitos de licença do Azure e do Console:
 
 Você pode criar backups de sistemas locais para o Azure Blob em todas as regiões comerciais do Azure e regiões do Azure Government. Você especifica a região onde os backups serão armazenados ao configurar o serviço.
 
-Você também pode criar backups para o Azure Blob nas regiões do Azure China (21Vianet) (China East, China East 2, China East 3, China North, China North 2 e China North 3) quando o agente do Console estiver implantado em uma região do Azure China. O agente do Console usa automaticamente os endpoints do Azure China com base em sua região, e a conta de storage de backup é criada na região do agente do Console.
+Você também pode criar backups no Azure Blob na região Azure China (21Vianet) North 3 quando o Console agent estiver implantado na região China North 3. Outras regiões do Azure China não são compatíveis. O Console agent usa automaticamente os endpoints do Azure China com base na sua região, e a conta de storage de backup é criada na região do Console agent.
 
 
 

@@ -281,7 +281,7 @@ Para obter uma lista de locais válidos do agente do Console, consulte um dos se
 * link:prev-ontap-backup-onprem-ontaps3.html["Fazer backup do ONTAP local para o ONTAP S3"]
 
 
-Para fazer backup no Azure Blob storage no Azure China (21Vianet), implante o agente do Console em uma região do Azure China no modo padrão. Para obter detalhes, consulte os procedimentos de backup do Azure listados acima.
+Para fazer backup no Azure Blob storage no Azure China (21Vianet), implante o agente do Console na região China North 3 no modo padrão. Para obter detalhes, consulte os procedimentos de backup do Azure listados acima.
 
 
 

@@ -23,7 +23,7 @@ Para obter detalhes sobre como criar um agente de console na AWS, consulte https
 +
 Para mais detalhes, consulte a postagem do blog https://community.netapp.com/t5/Tech-ONTAP-Blogs/BlueXP-Backup-and-Recovery-Feature-Blog-May-23-Updates/ba-p/444052["Blog de recursos de NetApp Backup and Recovery , maio de 2023"^] .
 
-* O NetApp Backup and Recovery pode fazer backup do Cloud Volumes ONTAP e de sistemas ONTAP locais no Azure Blob storage nas regiões do Microsoft Azure China (21Vianet) somente quando o agente do Console estiver implantado em uma região do Azure China. Um agente do Console em uma região comercial do Azure, no Azure Government ou em suas instalações não pode fazer backup para o Azure China. O agente do Console também deve ser executado no modo padrão, não no modo restrito.
+* O NetApp Backup and Recovery pode fazer backup do Cloud Volumes ONTAP e de sistemas ONTAP locais para o storage de Blob do Azure na região Microsoft Azure China (21Vianet) North 3 somente quando o agente do Console estiver implantado na região China North 3. Outras regiões do Azure China não são compatíveis. Um agente do Console em uma região comercial do Azure, no Azure Government ou nas suas instalações não pode fazer backup no Azure China. O agente do Console também deve ser executado no modo padrão, não no modo restrito.
 +
 Para obter detalhes sobre como criar um agente de console no Azure, consulte https://docs.netapp.com/us-en/console-setup-admin/task-install-connector-azure-bluexp.html["Instalando um agente de console no Azure"^] .
 
