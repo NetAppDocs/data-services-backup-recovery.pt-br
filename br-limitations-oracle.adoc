@@ -19,8 +19,22 @@ Analise as limitações atuais e as ações não suportadas para cargas de traba
 As seguintes ações não são suportadas para cargas de trabalho do Oracle Database na versão prévia do NetApp Backup and Recovery:
 
 * Após realizar uma recuperação incompleta restaurando um banco de dados para um ponto específico no tempo ou SCN, se posteriormente você precisar restaurar para um ponto anterior a essa recuperação, também deverá selecionar *arquivos de controle* nas configurações de destino da restauração. Sem restaurar o arquivo de controle, o banco de dados não poderá ser restaurado para um ponto anterior à recuperação incompleta anterior.
-* Na versão prévia de Backup and Recovery para implantação local do NetApp Console, os backups para storage de objetos são suportados apenas para destinos ONTAP S3 e StorageGRID. O arquivamento de backup não é suportado nesta versão prévia.
 * Backups offline
-* No momento, não há suporte para restaurar um banco de dados que atualmente é um standby em uma configuração do Oracle Data Guard para o local original. Em vez disso, restaure-o para um local alternativo.
+* A restauração de um banco de dados standby em uma configuração do Oracle Data Guard para o local original não tem suporte. Em vez disso, restaure-o em um local alternativo.
 * Configurações do Oracle Data Guard que utilizam RAC e configurações do Oracle Active Data Guard não são suportadas.
+* O storage de objetos compatível com S3 não é suportado para cargas de trabalho do Oracle Database.
+
+
+
+
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+== Limitações de storage de objetos na implantação local do NetApp Console
+
+Na implantação local do NetApp Console, você pode fazer backup de cargas de trabalho no Amazon S3, no Azure Blob storage, no StorageGRID, no ONTAP S3 e em storage de objetos compatível com S3. As seguintes limitações de storage de objetos se aplicam:
+
+* O Google Cloud Storage não é compatível como destino de backup.
+* O storage de objetos compatível com S3 é suportado apenas para os ONTAP Volumes e as cargas de trabalho do Kubernetes.
+* DataLock e o arquivamento não são compatíveis com backups em storage de objetos compatível com S3.
+* Para storage de objetos compatível com S3, o Backup and Recovery cria o bucket. Não é possível usar um bucket existente nem definir opções de criptografia no nível do bucket.
+* As configurações do MetroCluster não são compatíveis com storage de objetos compatível com S3.
 

@@ -17,10 +17,10 @@ summary: Faça backup dos dados de volume do ONTAP no local para o Google Cloud 
 Faça backup dos dados de volume dos seus sistemas ONTAP locais no Google Cloud Storage e em um sistema de storage secundário usando o NetApp Backup and Recovery. Prepare seu ambiente e, em seguida, ative os backups.
 
 
+NOTE: A implantação local do NetApp Console não oferece suporte ao Google Cloud Storage como destino de backup. As etapas desta página se aplicam somente ao NetApp Console.
+
+
 NOTE: Os "sistemas ONTAP locais" incluem os sistemas FAS, AFF e ONTAP Select .
-
-
-NOTE: Para alternar entre cargas de trabalho de NetApp Backup and Recovery , consultelink:br-start-switch-ui.html["Alterne para diferentes cargas de trabalho do NetApp Backup and Recovery"] .
 
 
 
@@ -88,7 +88,7 @@ Siga as instruções do Google para configurar essas opções de acesso privado.
 [[verify-or-add-permissions-to-the-console-agent]]
 === Verifique ou adicione permissões ao agente do Console
 
-Para usar a funcionalidade "Pesquisar e restaurar" do NetApp Backup and Recovery , você precisa ter permissões específicas na função do agente do Console para que ele possa acessar o serviço Google Cloud BigQuery.  Revise as permissões abaixo e siga as etapas se precisar modificar a política.
+Para usar a funcionalidade "Search & Restore" do NetApp Backup and Recovery, você precisa de permissões específicas na função para o agente do Console a fim de que ele possa acessar o serviço Google Cloud BigQuery. Analise as permissões abaixo e siga as etapas se você precisar modificar a política.
 
 .Passos
 . No https://console.cloud.google.com["Console do Google Cloud"^] , vá para a página *Funções*.
@@ -124,7 +124,7 @@ bigquery.tables.create
 ** Para o licenciamento BYOL do NetApp Backup and Recovery , você precisará do número de série da NetApp que lhe permitirá usar o serviço durante a duração e a capacidade da licença. link:br-start-licensing.html["Aprenda a gerenciar suas licenças BYOL"].
 
 
-* Você precisa ter uma assinatura do Google para o espaço de armazenamento de objetos onde seus backups serão localizados.
+* Você precisa de uma assinatura do Google para o espaço de storage de objetos onde seus backups ficarão.
 
 
 *Regiões suportadas*
@@ -188,7 +188,7 @@ Você deve configurar os seguintes requisitos no sistema que se conecta ao armaz
 * Para uma arquitetura de backup em cascata, configure as seguintes configurações no sistema _secundário_.
 
 
-Os seguintes requisitos de rede de cluster ONTAP são necessários:
+O cluster do ONTAP deve atender aos seguintes requisitos de rede:
 
 * O cluster ONTAP inicia uma conexão HTTPS pela porta 443 do LIF intercluster para o Google Cloud Storage para operações de backup e restauração.
 +
@@ -197,7 +197,7 @@ O ONTAP lê e grava dados de e para o storage de objetos. O storage de objetos n
 * O ONTAP requer uma conexão de entrada do agente do Console para o LIF de gerenciamento do cluster.  O agente do Console pode residir em uma VPC do Google Cloud Platform.
 * Um LIF intercluster é necessário em cada nó ONTAP que hospeda os volumes dos quais você deseja fazer backup.  O LIF deve ser associado ao _IPspace_ que o ONTAP deve usar para se conectar ao armazenamento de objetos. https://docs.netapp.com/us-en/ontap/networking/standard_properties_of_ipspaces.html["Saiba mais sobre IPspaces"^] .
 +
-Ao configurar o NetApp Backup and Recovery, você será solicitado a informar o IPspace a ser usado. Você deve escolher o IPspace ao qual cada LIF está associado. Pode ser o IPspace "padrão" ou um IPspace personalizado que você criou.
+Ao configurar o NetApp Backup and Recovery, o sistema solicita que você informe o IPspace a ser usado. Escolha o IPspace ao qual cada LIF está associado. Pode ser o IPspace "Default" ou um IPspace personalizado que você criou.
 
 * As LIFs de intercluster dos nós podem acessar o armazenamento de objetos.
 * Os servidores DNS foram configurados para a VM de armazenamento onde os volumes estão localizados.  Veja como https://docs.netapp.com/us-en/ontap/networking/configure_dns_services_auto.html["configurar serviços DNS para o SVM"^] .

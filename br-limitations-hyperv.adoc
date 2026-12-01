@@ -23,8 +23,22 @@ Analise as limitações atuais e as ações não suportadas para cargas de traba
 
 O NetApp Backup and Recovery não oferece suporte a estas ações para cargas de trabalho do Hyper-V:
 
-* Na versão prévia de Backup and Recovery para implantação local do NetApp Console, os backups para storage de objetos são suportados apenas para destinos ONTAP S3 e StorageGRID. O arquivamento de backup não é suportado nesta versão prévia.
-* O NetApp Backup and Recovery atualmente não oferece suporte à proteção de LUNs do Hyper-V hospedados em volumes FlexGroup.
+* O NetApp Backup and Recovery não oferece suporte à proteção de LUNs do Hyper-V hospedadas em volumes FlexGroup.
 * Não é possível criar grupos de recursos com máquinas virtuais de vários hosts do Hyper-V.
 * Não é possível restaurar VMs ou dados de VM entre sistemas com fornecedores de CPU diferentes (Intel para AMD ou vice-versa), independentemente da configuração de "Processor compatibility" no Hyper-V. Essa configuração oferece suporte apenas à compatibilidade entre diferentes gerações do mesmo fornecedor (por exemplo, Intel para Intel ou AMD para AMD).
+* O storage de objetos compatível com S3 não é compatível com cargas de trabalho do Hyper-V.
+
+
+
+
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+== Limitações de storage de objetos na implantação local do NetApp Console
+
+Na implantação local do NetApp Console, você pode fazer backup de cargas de trabalho no Amazon S3, no Azure Blob storage, no StorageGRID, no ONTAP S3 e em storage de objetos compatível com S3. As seguintes limitações de storage de objetos se aplicam:
+
+* O Google Cloud Storage não é compatível como destino de backup.
+* O storage de objetos compatível com S3 é suportado apenas para os ONTAP Volumes e as cargas de trabalho do Kubernetes.
+* DataLock e o arquivamento não são compatíveis com backups em storage de objetos compatível com S3.
+* Para storage de objetos compatível com S3, o Backup and Recovery cria o bucket. Não é possível usar um bucket existente nem definir opções de criptografia no nível do bucket.
+* As configurações do MetroCluster não são compatíveis com storage de objetos compatível com S3.
 

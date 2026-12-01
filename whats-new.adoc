@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: whats-new.html 
 keywords: 'what"s new, features, new, release notes, bugs, limitations, known issues, enhancements, fixes, backup, restore, NetApp Backup and Recovery, protection, sql server, workloads, volumes, snapshots' 
-summary: Saiba o que há de novo no NetApp Backup and Recovery. 
+summary: Confira os novos recursos, aprimoramentos e correções por data de lançamento para o NetApp Backup and Recovery. 
 ---
 = Novidades no NetApp Backup and Recovery
 :hardbreaks:
@@ -15,6 +15,46 @@ summary: Saiba o que há de novo no NetApp Backup and Recovery.
 
 [role="lead"]
 Saiba mais sobre os novos recursos, melhorias e correções no NetApp Backup and Recovery.
+
+
+
+[[01-december-2026]]
+== 01 de dezembro de 2026
+
+Esta versão do NetApp Backup and Recovery inclui as seguintes atualizações.
+
+
+
+[[netapp-console-local-deployment-ga-release-support]]
+=== Suporte à implantação local e à versão GA do NetApp Console
+
+Nesta versão, o NetApp Backup and Recovery agora oferece suporte à versão GA da implantação local do NetApp Console para todas as cargas de trabalho. A implantação local do NetApp Console é uma implantação autônoma do NetApp Console que você pode instalar na sua própria infraestrutura. A versão GA traz os seguintes novos recursos:
+
+* *Amazon S3 como destino de backup*: agora você pode fazer backup de volumes ONTAP locais, incluindo volumes FlexGroup, no Amazon S3 e restaurá-los a partir desses backups. Você pode criar um novo bucket ou usar um existente e usar o DataLock para proteger os backups contra exclusão e modificação.
+* *Azure Blob storage como destino de backup*: agora você pode fazer backup de volumes locais do ONTAP, incluindo volumes FlexGroup, no Azure Blob storage e restaurá-los desses backups. Você pode criar uma nova conta de armazenamento ou usar uma existente.
+* *storage de objetos compatível com S3 como destino de backup*: agora você pode fazer backup de volumes ONTAP locais em storage de objetos compatível com S3 de terceiros, como Wasabi ou MinIO, além do StorageGRID e do ONTAP S3. O DataLock, o arquivamento e as configurações do MetroCluster não são compatíveis com storage de objetos compatível com S3.
+* *Arquivamento do StorageGRID para AWS ou Azure*: agora você pode armazenar em camadas backups mais antigos do StorageGRID no Amazon S3 (S3 Glacier ou S3 Glacier Deep Archive) ou no armazenamento de Blobs do Azure para retenção de longo prazo com menor custo.
+* *Suporte do AWS PrivateLink*: agora você pode enviar o tráfego de backup para a Amazon S3 por meio de um endpoint de interface privada do S3 na sua VPC, em vez do endpoint público do S3.
+* *Suporte ao Azure Private Link*: NetApp Backup and Recovery agora pode criar um endpoint privado do Azure para a conta de armazenamento em uma sub-rede de sua escolha, para que o tráfego de backup permaneça na sua rede privada.
+* *Suporte a proxy*: o NetApp Backup and Recovery agora pode enviar tráfego de nuvem por meio do proxy que você configurar na implantação local do NetApp Console. Há suporte para proxies explícitos com ou sem login e para proxies explícitos que inspecionam o tráfego TLS usando seu certificado de CA. Proxies transparentes não são suportados.
+* *Catálogo de índices em um volume NFS do ONTAP*: Agora você pode armazenar o catálogo de índices usado pelo o ONTAP Volumes Search & Restore em um volume NFS do ONTAP de sua escolha, em vez de no armazenamento local do cluster de implantação local do NetApp Console.
+
+
+O Google Cloud Storage não é compatível como destino de backup na implantação local do NetApp Console.
+
+Para obter detalhes sobre a implantação local do NetApp Console, consulte o https://docs.netapp.com/us-en/console-local/["NetApp Console documentação de implantação local"^].
+
+
+
+[[kubernetes-workloads-enhancement]]
+=== Aprimoramento de cargas de trabalho do Kubernetes
+
+Nesta versão, o NetApp Backup and Recovery apresenta o seguinte aprimoramento para cargas de trabalho do Kubernetes:
+
+* *Suporte com disponibilidade geral para recursos isolados*: se você estiver executando o NetApp Backup and Recovery na implantação local do NetApp Console, poderá descobrir, proteger e restaurar recursos do Kubernetes isolados. Esse recurso não está mais em versão prévia e agora está em disponibilidade geral para esta versão.
+
+
+Para obter detalhes sobre como proteger cargas de trabalho do Kubernetes, consulte https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-kubernetes-protect-overview.html["Saiba mais sobre como proteger cargas de trabalho do Kubernetes com NetApp Backup and Recovery"^].
 
 
 

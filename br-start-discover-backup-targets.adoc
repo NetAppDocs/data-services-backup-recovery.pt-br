@@ -25,6 +25,9 @@ Configure seus destinos de backup (Amazon Web Services (AWS) S3, ONTAP S3, stora
 
 Você pode descobrir esses alvos automaticamente ou adicioná-los manualmente.
 
+
+NOTE: A implantação local do NetApp Console não oferece suporte ao Google Cloud Storage como destino de backup. A opção *GCP* não está disponível na implantação local do NetApp Console.
+
 Forneça as credenciais para acessar a conta de armazenamento. NetApp Backup and Recovery usa essas credenciais para descobrir e verificar o acesso aos seus buckets de destino de backup.
 
 .Antes de começar
@@ -119,7 +122,7 @@ Adicione manualmente um bucket a um destino de backup externo em vez de deixar q
 
 *** *Controle de versão*: selecione esta opção para habilitar o controle de versão para o bucket S3.  O controle de versão permite que você mantenha várias versões de objetos no bucket, o que pode ser útil para fins de backup e recuperação.
 *** *Tags*: Selecione tags para o bucket S3.  Tags são pares de chave-valor que podem ser usados para organizar e gerenciar seus recursos do S3.
-*** *Criptografia*: Selecione o tipo de criptografia para o bucket S3.  As opções são chaves gerenciadas pelo AWS S3 ou chaves do AWS Key Management Service.  Se você selecionar chaves do AWS Key Management Service, deverá fornecer o ID da chave.
+*** *Criptografia*: selecione o tipo de criptografia para o bucket do S3. As opções são chaves gerenciadas pelo AWS S3 ou chaves do AWS Key Management Service. Se você selecionar chaves do AWS Key Management Service, deverá fornecer o ID da chave.
 
 
 ** Para o Azure:

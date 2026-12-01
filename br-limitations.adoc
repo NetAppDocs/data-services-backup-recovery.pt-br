@@ -14,14 +14,29 @@ summary: Revise as limitações conhecidas do NetApp Backup and Recovery com car
 
 
 [role="lead"]
-Analise estas limitações antes de usar o NetApp Backup and Recovery para cargas de trabalho do SQL Server.
+Antes de proteger seus dados, revise as limitações de storage de objetos, clonagem e migração do SnapCenter e do NetApp Backup and Recovery para cargas de trabalho do SQL Server.
 
 
 
-[[backup-and-recovery-preview-for-netapp-console-local-deployment-limitation]]
-== Limitação da prévia do Backup and Recovery para implantação local do NetApp Console
+[[object-storage-limitations]]
+== Limitações do storage de objetos
 
-Na versão prévia de Backup and Recovery para implantação local do NetApp Console, os backups para storage de objetos são suportados apenas para destinos ONTAP S3 e StorageGRID. O arquivamento de backup não é suportado nesta versão prévia.
+* O storage de objetos compatível com S3 não é suportado para cargas de trabalho do SQL Server.
+
+
+
+
+[[object-storage-limitations-in-netapp-console-local-deployment]]
+== Limitações de storage de objetos na implantação local do NetApp Console
+
+Na implantação local do NetApp Console, você pode fazer backup de cargas de trabalho no Amazon S3, no Azure Blob storage, no StorageGRID, no ONTAP S3 e em storage de objetos compatível com S3. As seguintes limitações de storage de objetos se aplicam:
+
+* O Google Cloud Storage não é compatível como destino de backup.
+* O storage de objetos compatível com S3 é suportado apenas para os ONTAP Volumes e as cargas de trabalho do Kubernetes.
+* DataLock e o arquivamento não são compatíveis com backups em storage de objetos compatível com S3.
+* Para storage de objetos compatível com S3, o Backup and Recovery cria o bucket. Não é possível usar um bucket existente nem definir opções de criptografia no nível do bucket.
+* As configurações do MetroCluster não são compatíveis com storage de objetos compatível com S3.
+
 
 
 
@@ -33,13 +48,6 @@ Na versão prévia de Backup and Recovery para implantação local do NetApp Con
 * A escolha de grupos I não é suportada.
 * A escolha de opções de QOS (taxa de transferência máxima) não é suportada.
 
-
-
-
-[[standard-deployment-mode-only]]
-== Somente modo de implantação padrão
-
-Esta versão do NetApp Backup and Recovery funciona apenas no modo de implantação padrão, não nos modos restrito ou privado.
 
 
 

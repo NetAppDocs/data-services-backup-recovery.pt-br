@@ -4,7 +4,7 @@ permalink: br-use-hyperv-protect-overview.html
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
 summary: Faça backup de máquinas virtuais Hyper-V de sistemas ONTAP locais para storage primário e storage secundário e restaure-as para proteger seus dados. 
 ---
-= Proteja as cargas de trabalho do Hyper-V com o NetApp Backup and Recovery
+= Saiba mais sobre a proteção de cargas de trabalho do Hyper-V em NetApp Backup and Recovery
 :hardbreaks:
 :allow-uri-read: 
 :nofooter: 
@@ -15,8 +15,6 @@ summary: Faça backup de máquinas virtuais Hyper-V de sistemas ONTAP locais par
 
 [role="lead"]
 Use o NetApp Backup and Recovery para fazer backup e restaurar VMs Hyper-V independentes, instâncias de cluster de failover e VMs provisionadas pelo SCVMM hospedadas em um compartilhamento CIFS.
-
-Você pode fazer backup de cargas de trabalho do Hyper-V no Amazon S3 ou no StorageGRID e restaurá-las em um host Hyper-V no local.
 
 Use o NetApp Backup and Recovery para implementar uma estratégia de proteção 3-2-1, com três cópias dos seus dados de origem em dois sistemas de armazenamento diferentes e uma cópia na nuvem. Os benefícios da abordagem 3-2-1 incluem:
 

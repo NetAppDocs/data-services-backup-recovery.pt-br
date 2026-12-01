@@ -1,0 +1,12 @@
+= 
+:allow-uri-read: 
+
+
+Na implantação local do NetApp Console, você pode fazer backup de cargas de trabalho no Amazon S3, no Azure Blob storage, no StorageGRID, no ONTAP S3 e em storage de objetos compatível com S3. As seguintes limitações de storage de objetos se aplicam:
+
+* O Google Cloud Storage não é compatível como destino de backup.
+* O storage de objetos compatível com S3 é suportado apenas para os ONTAP Volumes e as cargas de trabalho do Kubernetes.
+* DataLock e o arquivamento não são compatíveis com backups em storage de objetos compatível com S3.
+* Para storage de objetos compatível com S3, o Backup and Recovery cria o bucket. Não é possível usar um bucket existente nem definir opções de criptografia no nível do bucket.
+* As configurações do MetroCluster não são compatíveis com storage de objetos compatível com S3.
+

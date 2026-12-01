@@ -14,7 +14,7 @@ summary: Configure os destinos de backup e as permissões do S3 para o NetApp Ba
 [role="lead"]
 Prepare um local externo, como o StorageGRID, AWS ou Azure, e configure as permissões necessárias para que ele possa servir como destino de backup.
 
-Antes de começar, reviselink:concept-start-prereq.html["pré-requisitos"] para garantir que seu ambiente esteja pronto.
+Antes de começar, revise link:concept-start-prereq.html["pré-requisitos"] para confirmar que seu ambiente está pronto.
 
 
 
@@ -59,17 +59,22 @@ Após configurar o próprio destino de backup, adicione-o como um destino de bac
 
 Você precisará configurar dois conjuntos de permissões do AWS S3:
 
-* Permissões para o agente do Console criar e gerenciar o bucket do S3.
+* Permissões para criar e gerenciar o bucket do S3. No NetApp Console, essas permissões pertencem ao agente do Console. Na implantação local do NetApp Console, que não usa um agente do Console, essas permissões pertencem às credenciais da AWS que você adiciona à implantação local do NetApp Console.
 * Permissões para o cluster ONTAP local para que ele possa ler e gravar dados no bucket S3.
 
 
 .Passos
-. Confirme se o agente do Console possui as permissões necessárias. Para obter detalhes, consulte  https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-aws.html["Permissões de política do NetApp Console"].
+. Confirme se as permissões para criar e gerenciar o bucket S3 estão configuradas:
++
+** *O NetApp Console*: confirme se o agente do Console tem as permissões necessárias. Para obter detalhes, consulte  https://docs.netapp.com/us-en/console-setup-admin/reference-permissions-aws.html["Permissões de política do NetApp Console"].
+** *Implantação local do NetApp Console*: adicione suas credenciais da AWS à implantação local do NetApp Console e confirme se o usuário da AWS tem as permissões necessárias. Para obter a lista de permissões, consulte link:prev-ontap-backup-onprem-aws.html#requirements-for-netapp-console-local-deployment["Requisitos para a implantação local do NetApp Console"].
 +
 
 NOTE: Ao criar backups nas regiões da AWS China, você precisa alterar o nome do recurso da AWS "arn" em todas as seções _Resource_ nas políticas do IAM de "aws" para "aws-cn"; por exemplo `arn:aws-cn:s3:::netapp-backup-*` .
 
-. Ao ativar o serviço, o assistente de backup solicitará que você insira uma chave de acesso e uma chave secreta. Essas credenciais são passadas para o cluster do ONTAP para que o ONTAP possa fazer backup e restaurar dados no bucket S3. Para isso, você precisará criar um usuário IAM com as seguintes permissões.
+
+
+. Ao ativar o serviço, o assistente de backup solicitará que você insira uma chave de acesso e uma chave secreta. Essas credenciais são passadas para o cluster do ONTAP para que o ONTAP possa fazer backup e restaurar dados no bucket S3. Para fornecer essas credenciais, crie um usuário IAM com as seguintes permissões.
 +
 Consulte o  https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-user.html["Documentação da AWS: Criando uma função para delegar permissões a um usuário do IAM"^].
 
