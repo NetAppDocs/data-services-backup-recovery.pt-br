@@ -141,12 +141,25 @@ Use estes links para assinar um contrato PAYGO para o NetApp Backup and Recovery
 [[exceeding-license-capacity]]
 == Excedendo a capacidade da licença
 
-Exceder sua capacidade licenciada de proteção para storage de objetos aciona as tarifas PAYGO. Sem uma assinatura PAYGO, você não pode criar novos backups para storage de objetos, embora ainda possa restaurar backups existentes sem garantia de serviço. Snapshots locais e a replicação para o storage secundário do ONTAP não são afetados. Renove sua licença antes que ela expire, pois uma licença expirada impede novos backups para storage de objetos e interrompe o serviço.
+Exceder a capacidade licenciada para proteção de storage de objetos aciona as tarifas PAYGO (pague conforme o uso). O que acontece a seguir depende do seu tipo de licença:
+
+* *BYOL com assinatura PAYGO*: as operações de backup e restauração continuam sem interrupção. A capacidade que exceder sua licença BYOL será cobrada por meio da sua assinatura PAYGO. Por exemplo, se você tiver uma licença BYOL de 10 TiB, toda a capacidade que exceder 10 TiB será cobrada de acordo com as tarifas PAYGO.
+* *BYOL sem uma assinatura PAYGO*: você não pode criar novos backups para o storage de objetos, embora ainda possa restaurar backups existentes sem garantia de serviço.
+* *Assinatura PAYGO*: não há capacidade licenciada a ser excedida. A cobrança é feita por hora, de acordo com os dados dos quais você faz backup no storage de objetos.
+
+
+Snapshots locais e a replicação para o storage secundário do ONTAP não são afetados. Renove sua licença antes que ela expire, pois uma licença expirada impede novos backups para storage de objetos e interrompe o serviço.
 
 
 
 [[what-happens-when-your-license-expires]]
 == O que acontece quando sua licença expira
+
+Quando sua licença BYOL expira, o que acontece depende de se você também tem uma assinatura PAYGO:
+
+* *Com uma assinatura PAYGO*: a proteção para o storage de objetos continua sem interrupção do serviço, e a capacidade que você protege é cobrada de acordo com as tarifas PAYGO.
+* *Sem uma assinatura PAYGO*: o serviço é interrompido. Consulte a lista a seguir para saber o que continua funcionando e o que para de funcionar.
+
 
 Quando sua licença do NetApp Backup and Recovery expirar:
 
