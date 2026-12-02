@@ -1051,7 +1051,6 @@
   <block id="9f7ffee1eceee89970c1950415fb5571" category="list-text">Escolha um ponto de recuperação da lista e selecione o ícone Ações<block ref="2137b8853c2ddb346939b7d46bf562c2" category="inline-image-macro-rx" type="image"></block> &gt; *Monte*.</block>
   <block id="ec199251d5b8b5f5f025a6ce61f48e7f" category="list-text">Na caixa de diálogo que aparece, faça o seguinte:</block>
   <block id="7a17bc0c3eb12490e5fab852eef3c64c" category="list-text">Escolha o host que deve montar o ponto de recuperação na lista.</block>
-  <block id="64c95544e53fc31ca48f74480a33bfe4" category="list-text">Selecione qual local o Backup and Recovery deve usar para montar o ponto de recuperação.  Para a versão de pré-visualização, a montagem a partir do armazenamento de objetos não é suportada.</block>
   <block id="96a0bc8738e149cc2c970e821cab7d08" category="paragraph">O caminho de montagem que o Backup and Recovery deve usar é exibido.</block>
   <block id="da4155d1cceea0707c4abe61465647f3" category="list-text">Selecione *Montar*.</block>
   <block id="87f1df33c9d0ca12a7396f2e8f264291" category="paragraph">O ponto de recuperação é montado no host Oracle.</block>
@@ -3126,7 +3125,6 @@
   <block id="e98d121a976b5b0869d0f6964c675ad8" category="paragraph-title">Cargas de trabalho suportadas</block>
   <block id="3f4a151090dc4fc248f982a6f4be9919" category="paragraph">O NetApp Backup and Recovery protege os seguintes tipos de cargas de trabalho:</block>
   <block id="23d6a9248d1083059233422499f3d2d5" category="list-text">Instâncias e bancos de dados do Microsoft SQL Server armazenados em disco físico e em Disco de Máquina Virtual VMware (VMDK) sobre VMFS ou NFS.</block>
-  <block id="6619e379e3694efd4480482eee432681" category="list-text">Cargas de trabalho do Oracle Database (Prévia)</block>
   <block id="933247e0be7796a309cfa4c95bd34938" category="list-title">Sistemas suportados</block>
   <block id="6480be056b2a8398cb100f9a310f6040" category="list-text">SAN ONTAP local (protocolo iSCSI) e NAS (usando protocolos NFS e CIFS) com ONTAP versão 9.8 ou superior.</block>
   <block id="7a90fde5622dcca215688cd078d7dd01" category="list-text">Cloud Volumes ONTAP 9.8 ou superior para Google Cloud Platform (usando os protocolos NFS e CIFS)</block>
@@ -3505,17 +3503,14 @@
   <block id="a5e9d16a9cc07839a654d90f3a7a4b97" category="list-text">Se você optar por restaurar para uma classe de armazenamento diferente, selecione uma classe de armazenamento de destino que corresponda a cada classe de armazenamento de origem.</block>
   <block id="36232457f4c28ae76f2c98b665ead40c" category="inline-link">Use objetos do Trident Protect AppVault para gerenciar buckets</block>
   <block id="8cce25f9f8aead82fb847fec859b60d7" category="admonition">Se você precisar criar um AppVault em um cluster Kubernetes para facilitar a restauração de um backup ou snapshot criado usando Trident Protect, consulte <block ref="c0135beaf775585a3c544dba5d035e47" category="inline-link-rx"></block>.</block>
-  <block id="ecd47ecc902c53d5808953e54e89b94f" category="list-text">*Cargas de trabalho do Oracle Database (Prévia)*:</block>
   <block id="0e8ecb4e7677fd2e4d2af938fc466bff" category="inline-link-macro">Proteger cargas de trabalho do Oracle Database</block>
   <block id="95815b21a64646ca02a4d958d053cef7" category="list-text">Consulte <block ref="840bb935154607a5be4199a217b0bf56" category="inline-link-macro-rx"></block>.</block>
   <block id="ac48592f4b6ad81597a3d86209bce635" category="section-title">Requisitos para proteger cargas de trabalho do Oracle Database</block>
   <block id="5254dbe16e57a413455e2c5f7d5e70a1" category="list-text">Certifique-se de que a porta TCP 443 esteja desbloqueada na direção de saída entre o cluster Kubernetes, o Trident Protect Connector e o proxy Trident Protect.</block>
   <block id="e45770f83b5d2c438c00dea64c505ce7" category="sidebar">Limitações conhecidas para cargas de trabalho do Oracle Database</block>
-  <block id="c33d3729ba9e6e1c1dd6ccc4b6c7f949" category="sidebar">Proteger cargas de trabalho do Oracle Database (Prévia)</block>
   <block id="1e6021824e75d382885d2bb2e945f719" category="sidebar">Restaurar aplicativos Kubernetes usando recursos personalizados</block>
   <block id="6108d5ad430f0631e5c6e10714ba980c" category="doc">Cargas de trabalho do Microsoft Hyper-V suportadas em General Availability (GA)</block>
   <block id="c5db154b8366e71dcf87e4624b1a0112" category="paragraph">O suporte para cargas de trabalho do Microsoft Hyper-V agora está geralmente disponível (GA) em NetApp Backup and Recovery.</block>
-  <block id="bd7b6aa0517dacb10ee10e479293ef82" category="sidebar">Proteger cargas de trabalho do Oracle Database (prévia)</block>
   <block id="dbeedec7ca35d125dd2a7ee8355c41f5" category="section-title">Cargas de trabalho VMware suportadas na General Availability (GA)</block>
   <block id="1fe60033089958dd8dab2fc11925056d" category="section-title">Excedendo a capacidade da licença</block>
   <block id="5a9e2fbc6e8b2849a76465cd1a86c575" category="doc">Cargas de trabalho KVM suportadas na General Availability (GA)</block>
@@ -4542,7 +4537,6 @@
   <block id="3ef0d14dd5ba3893ba5ae4cc69c94cc1" category="paragraph">Analise as limitações atuais para cargas de trabalho KVM em NetApp Backup and Recovery.</block>
   <block id="789a2f873b0793ecf5e90a772caa8f5a" category="list-text">Os backups podem falhar se o Agente Convidado do QEMU não estiver em execução em uma VM protegida. Para evitar esse problema, certifique-se de que o <block ref="c17d9742912ea08e0cfecda90a08c954" prefix=" " category="inline-code"></block> daemon esteja em execução na VM antes de iniciar o backup.</block>
   <block id="b75d58390eb409a382b3ead59bb76e1b" category="paragraph">Analise as limitações atuais e as ações não suportadas para cargas de trabalho do Oracle Database em NetApp Backup and Recovery.</block>
-  <block id="ec144d60491c9b7494b24fab22346ba5" category="paragraph">As seguintes ações não são suportadas para cargas de trabalho do Oracle Database na versão prévia do NetApp Backup and Recovery:</block>
   <block id="1e59d3c74d22d3e5d64384e705814972" category="list-text">Backups offline</block>
   <block id="c728b6398b0adc1c246c74777c851609" category="doc">Limitações conhecidas para cargas de trabalho VMware em NetApp Backup and Recovery</block>
   <block id="ec7b6aa75e20b6c1f98b90eaa91956dd" category="paragraph">Você não pode atribuir várias políticas que usem o mesmo nível de agendamento (por exemplo, por hora, diariamente ou semanalmente) a um recurso. O NetApp Backup and Recovery não importará esses recursos do SnapCenter.</block>
@@ -5568,7 +5562,6 @@
   <block id="7ed9eebaad97e0f936b753873e6ff586" category="list-text">*Proteção de discos abrangentes para VMs SAN*: para configurações de CIFS e SAN, agora você pode proteger todos os discos conectados a cada VM em um grupo de proteção. Isso inclui arquivos distribuídos em vários volumes do ONTAP ou sistemas de storage do ONTAP (discos abrangentes) e arquivos limitados a um único local.</block>
   <block id="82dd01a289cf98e9d962781faec1018b" category="paragraph">*Gerenciamento automático de logs de arquivamento*: durante as operações de restauração e clonagem de banco de dados, o NetApp Backup and Recovery detecta e monta automaticamente os logs de arquivamento necessários e os desmonta quando a operação é concluída. São suportadas fontes de log de storage primário, secundário e de storage de objetos.</block>
   <block id="92337d8e70dfe880909b2051333e2fe4" category="paragraph">*Alteração de licenciamento*: as cobranças não se aplicam mais a backups que usam arquiteturas de disco para disco ou de disco para disco com distribuição (fan-out). As cobranças se aplicam somente a backups para storage de objetos, incluindo backups que usam arquiteturas 3-2-1 ou de disco para storage de objetos.</block>
-  <block id="7065e852c4b6888b4e74708a90ddb20d" category="list-text">Nenhuma licença é necessária para cargas de trabalho do Oracle Database, pois ele está em status de versão Preview.</block>
   <block id="e28980c3ae4b3c703cc7a4f8d25ecda7" category="admonition">Para configurações de CIFS e SAN, o Backup and Recovery protege automaticamente todos os discos conectados a cada VM no grupo de proteção. Isso inclui arquivos distribuídos em vários volumes do ONTAP ou sistemas de storage do ONTAP (discos que abrangem vários volumes) e arquivos limitados a um único local (discos que não abrangem vários volumes).</block>
   <block id="c138f0fc5add74f3ad77a943271dcc42" category="section-title">Veja informações sobre os pontos de restauração disponíveis do Oracle Database</block>
   <block id="b8294ceea04597d2d60f5b28b3b3f610" category="paragraph">Veja os pontos de restauração disponíveis, incluindo o número SCN e a encarnação associada do banco de dados.</block>
@@ -6539,4 +6532,10 @@
   <block id="5843de4f6940da18327285ce4753bacd" category="paragraph">Quando sua licença BYOL expira, o que acontece depende de se você também tem uma assinatura PAYGO:</block>
   <block id="a6ff3a7bdb0c46eb0d2ac6510c62b3fb" category="list-text">*Com uma assinatura PAYGO*: a proteção para o storage de objetos continua sem interrupção do serviço, e a capacidade que você protege é cobrada de acordo com as tarifas PAYGO.</block>
   <block id="e5ea4919b8d9fba04f0f1e3789bd742d" category="list-text">*Sem uma assinatura PAYGO*: o serviço é interrompido. Consulte a lista a seguir para saber o que continua funcionando e o que para de funcionar.</block>
+  <block id="6efa7b3ad8bbc6a0362640d01cfb3814" category="section-title">Cargas de trabalho do Oracle Database compatíveis com a disponibilidade geral (GA)</block>
+  <block id="ebd7b30fbab3e0b5517e4b9cd560d861" category="paragraph">O suporte para cargas de trabalho do Oracle Database não está mais em status de Preview e agora está disponível de forma geral (GA) no NetApp Backup and Recovery.</block>
+  <block id="372b62f8e5c76687e01ce780e2ff643b" category="paragraph">As seguintes ações não são compatíveis com cargas de trabalho do Oracle Database no NetApp Backup and Recovery:</block>
+  <block id="808660b0b4a334db2719398df8b4393e" category="list-text">Selecione qual local o Backup and Recovery deve usar para montar o ponto de recuperação. Não há suporte para montagem a partir do armazenamento de objetos.</block>
+  <block id="4f5a36592b79c5a274f1c98a0058ff9b" category="list-text">*Cargas de trabalho do Oracle Database*:</block>
+  <block id="074fcb15db6c0ac8d8845d884bd99f2b" category="list-text">Cargas de trabalho do Oracle Database</block>
 </blocks>

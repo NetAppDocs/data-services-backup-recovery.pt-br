@@ -37,7 +37,7 @@ Uma lista de pontos de recuperação para esse banco de dados é exibida.
 . Na caixa de diálogo que aparece, faça o seguinte:
 +
 .. Escolha o host que deve montar o ponto de recuperação na lista.
-.. Selecione qual local o Backup and Recovery deve usar para montar o ponto de recuperação.  Para a versão de pré-visualização, a montagem a partir do armazenamento de objetos não é suportada.
+.. Selecione qual local o Backup and Recovery deve usar para montar o ponto de recuperação. Não há suporte para montagem a partir do armazenamento de objetos.
 +
 O caminho de montagem que o Backup and Recovery deve usar é exibido.
 
