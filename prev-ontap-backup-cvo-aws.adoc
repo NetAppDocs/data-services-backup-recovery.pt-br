@@ -48,7 +48,11 @@ Informações necessárias para usar chaves gerenciadas pelo cliente para cripto
 
 Para o licenciamento PAYGO do NetApp Backup and Recovery , uma assinatura do Console está disponível no AWS Marketplace que permite implantações do Cloud Volumes ONTAP e do NetApp Backup and Recovery.  Você precisa https://aws.amazon.com/marketplace/pp/prodview-oorxakq6lq7m4?sr=0-8&ref_=beagle&applicationId=AWSMPContessa["assinar esta assinatura do NetApp Console"^] antes de habilitar o NetApp Backup and Recovery.  O faturamento do NetApp Backup and Recovery é feito por meio desta assinatura.
 
-Para um contrato anual que permite fazer backup de dados Cloud Volumes ONTAP e de dados ONTAP locais, você precisa assinar o https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["Página do AWS Marketplace"^] e então https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["associe a assinatura às suas credenciais da AWS"^] .
+NetApp oferece duas opções de implantação no AWS Marketplace, nas quais você pode fazer backup dos dados do Cloud Volumes ONTAP e dos dados locais:
+
+* Se você implantar o Cloud Volumes ONTAP por meio do link:https://docs.netapp.com/us-en/storage-management-cloud-volumes-ontap/task-onboard-cvo-aws-marketplace.html["listagem independente no AWS Marketplace"], poderá usar essa licença separadamente para a assinatura. Para usar duas licenças, você precisa converter a licença independente do plano Professional para o plano Essentials.
+* Se você usar o link:https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["NetApp Intelligent Services listado"^], assine por meio dessa listagem e, em seguida https://docs.netapp.com/us-en/console-setup-admin/task-adding-aws-accounts.html["associe a assinatura às suas credenciais da AWS"^]. Com essa opção, você só pode ter uma licença associada às credenciais da AWS.
+
 
 Para um contrato anual que permite agrupar o Cloud Volumes ONTAP e o NetApp Backup and Recovery, você deve configurar o contrato anual ao criar um sistema Cloud Volumes ONTAP. Esta opção não permite fazer backup de dados on-premises.
 
