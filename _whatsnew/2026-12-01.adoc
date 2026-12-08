@@ -30,7 +30,7 @@ Para obter detalhes sobre a implantação local do NetApp Console, consulte o ht
 
 Nesta versão, o NetApp Backup and Recovery apresenta o seguinte aprimoramento para cargas de trabalho do Kubernetes:
 
-* *Suporte com disponibilidade geral para recursos isolados*: se você estiver executando o NetApp Backup and Recovery na implantação local do NetApp Console, poderá descobrir, proteger e restaurar recursos do Kubernetes isolados. Esse recurso não está mais em versão prévia e agora está em disponibilidade geral para esta versão.
+* *Suporte com disponibilidade geral para recursos isolados da internet*: se você executar o NetApp Backup and Recovery em uma implantação local do NetApp Console, poderá descobrir, proteger e restaurar recursos do Kubernetes isolados da internet. Esse recurso não está mais em versão prévia e agora está geralmente disponível nesta versão.
 
 
 Para obter detalhes sobre como proteger cargas de trabalho do Kubernetes, consulte https://docs.netapp.com/us-en/data-services-backup-recovery/br-use-kubernetes-protect-overview.html["Saiba mais sobre como proteger cargas de trabalho do Kubernetes com NetApp Backup and Recovery"^].

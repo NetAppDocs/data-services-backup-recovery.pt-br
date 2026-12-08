@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: concept-backup-to-cloud.html 
 keywords: backing up, restoring, back up, backup, restore, cloud volumes ontap, aws, azure, s3, blob, google cloud, storagegrid, back up volumes, cloud backup, restore volumes, cost, on-premises ontap, onprem, applications, virtual machines, backup and recovery 
-summary: Saiba como o NetApp Backup and Recovery protege as cargas de trabalho do ONTAP, incluindo volumes, bancos de dados, máquinas virtuais e aplicativos Kubernetes, com informações sobre destinos suportados, licenciamento e custos. 
+summary: Saiba como o NetApp Backup and Recovery protege volumes do ONTAP, bancos de dados, máquinas virtuais e aplicativos Kubernetes, incluindo destinos compatíveis, licenciamento e custos. 
 ---
 = Saiba mais sobre o NetApp Backup and Recovery
 :hardbreaks:
@@ -25,7 +25,7 @@ O suporte para backup e recuperação já está integrado a todos os sistemas ON
 [[what-you-can-do-with-netapp-backup-and-recovery]]
 == O que você pode fazer com o NetApp Backup and Recovery
 
-Use o NetApp Backup and Recovery para atingir os seguintes objetivos:
+Use o NetApp Backup and Recovery para proteger e recuperar essas cargas de trabalho:
 
 * * Cargas de trabalho de volume ONTAP *:
 +
@@ -185,7 +185,7 @@ link:br-start-licensing.html["Aprenda a configurar licenças"].
 == Cargas de trabalho, sistemas e destinos de backup suportados
 
 .Cargas de trabalho suportadas
-O NetApp Backup and Recovery protege os seguintes tipos de cargas de trabalho:
+O NetApp Backup and Recovery protege estes tipos de cargas de trabalho:
 
 * Volumes ONTAP
 * Instâncias e bancos de dados do Microsoft SQL Server armazenados em disco físico e em Disco de Máquina Virtual VMware (VMDK) sobre VMFS ou NFS.
@@ -258,8 +258,8 @@ Se você tiver vários agentes do Console na mesma organização do NetApp Conso
 [[terms-for-netapp-backup-and-recovery]]
 == Termos para NetApp Backup and Recovery
 
-Você pode se beneficiar ao entender alguma terminologia relacionada à proteção.
+Compreender esses termos ajuda você a proteger suas cargas de trabalho.
 
 * *Proteção*: Proteção no NetApp Backup and Recovery significa garantir que snapshots e backups imutáveis ​​ocorram regularmente em um domínio de segurança diferente usando políticas de proteção.
-* *Carga de trabalho*: uma carga de trabalho no NetApp Backup and Recovery pode incluir volumes ONTAP , instâncias e bancos de dados do Microsoft SQL Server; VMs e datastores do VMware; ou clusters e aplicativos do Kubernetes.
+* *Carga de trabalho*: uma carga de trabalho no NetApp Backup and Recovery pode incluir volumes do ONTAP; instâncias e bancos de dados do Microsoft SQL Server; VMs e datastores do VMware; ou clusters e aplicativos do Kubernetes.
 

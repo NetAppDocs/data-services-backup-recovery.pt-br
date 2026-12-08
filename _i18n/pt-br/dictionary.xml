@@ -1213,7 +1213,6 @@
   <block id="2aceb93307f82c2d88347faa7eaa4e71" category="list-text">Insira o nome do recurso que você deseja restaurar ou filtre pelo vCenter, datacenter ou armazenamento de dados onde o recurso que você deseja restaurar está localizado.</block>
   <block id="a5315c2927cf2b05876fdd6713fbd713" category="summary">O NetApp Backup and Recovery é um serviço de dados que fornece proteção de dados eficiente, segura e econômica para todas as suas cargas de trabalho ONTAP , incluindo volumes, bancos de dados, máquinas virtuais e cargas de trabalho do Kubernetes.</block>
   <block id="1f603af7daec690416eee590da3bda4c" category="section-title">O que você pode fazer com o NetApp Backup and Recovery</block>
-  <block id="fa9b71fd6339baf1b1e8d4ce0528032e" category="paragraph">Use o NetApp Backup and Recovery para atingir os seguintes objetivos:</block>
   <block id="3b9135fa974c68d619894497e2801b13" category="list-text">* Cargas de trabalho de volume ONTAP *:</block>
   <block id="2565579856adf676ae32e330c247eaf5" category="list-text">Crie snapshots locais, replique para armazenamento secundário e faça backup de volumes ONTAP de sistemas ONTAP locais ou Cloud Volumes ONTAP para armazenamento de objetos em sua conta de nuvem pública ou privada.</block>
   <block id="316cc7c6ce94033b53fda593f26e3d57" category="list-text">Crie backups incrementais permanentes em nível de bloco que são armazenados em outro cluster ONTAP e no armazenamento de objetos na nuvem.</block>
@@ -1284,9 +1283,7 @@
   <block id="ee82f46e3a70a2e8b8d75fdf4c3764e6" category="inline-link">Saiba mais sobre identidade e acesso do NetApp Console</block>
   <block id="79e20fc04fa656330f79b6dd46d5a05f" category="paragraph">As cópias de backup são associadas à organização do NetApp Console na qual o agente do Console reside.<block ref="4e5c5e42e62ee9e4486cf5742c534765" category="inline-link-rx"></block> .</block>
   <block id="dd14c0226727e5a59862ee6dc7593835" category="paragraph">Se você tiver vários agentes do Console na mesma organização do NetApp Console , cada agente do Console exibirá a mesma lista de backups.</block>
-  <block id="4631dd7356561dcd994558a79249bcaa" category="paragraph">Você pode se beneficiar ao entender alguma terminologia relacionada à proteção.</block>
   <block id="3d64ce7622c605da7588f1fc1631218b" category="list-text">*Proteção*: Proteção no NetApp Backup and Recovery significa garantir que snapshots e backups imutáveis ​​ocorram regularmente em um domínio de segurança diferente usando políticas de proteção.</block>
-  <block id="d67d3b3386ed426c121867b5d4117a50" category="list-text">*Carga de trabalho*: uma carga de trabalho no NetApp Backup and Recovery pode incluir volumes ONTAP , instâncias e bancos de dados do Microsoft SQL Server; VMs e datastores do VMware; ou clusters e aplicativos do Kubernetes.</block>
   <block id="ccc193cf85b1791b2d154f384494e867" category="section-title">Crie sistemas no NetApp Console primeiro</block>
   <block id="622484b59c6c90c17c903e6613c0b420" category="inline-link-macro">Pré-requisitos do NetApp Backup and Recovery</block>
   <block id="6fbfec2a1c46522c551758b61a539a68" category="paragraph">Verifique especificamente os requisitos do SnapCenter em<block ref="d76c420ac2f37124b5dd6dc65b4770ce" category="inline-link-macro-rx"></block> .</block>
@@ -3121,7 +3118,6 @@
   <block id="6fa5c823869ff5f58a4f5dcaaa68d86d" category="list-text">A segunda opção é adquirir um contrato anual.</block>
   <block id="0d3a443ca8a1a321c3c002699cfc04c3" category="section-title">Cargas de trabalho, sistemas e destinos de backup suportados</block>
   <block id="e98d121a976b5b0869d0f6964c675ad8" category="paragraph-title">Cargas de trabalho suportadas</block>
-  <block id="3f4a151090dc4fc248f982a6f4be9919" category="paragraph">O NetApp Backup and Recovery protege os seguintes tipos de cargas de trabalho:</block>
   <block id="23d6a9248d1083059233422499f3d2d5" category="list-text">Instâncias e bancos de dados do Microsoft SQL Server armazenados em disco físico e em Disco de Máquina Virtual VMware (VMDK) sobre VMFS ou NFS.</block>
   <block id="933247e0be7796a309cfa4c95bd34938" category="list-title">Sistemas suportados</block>
   <block id="6480be056b2a8398cb100f9a310f6040" category="list-text">SAN ONTAP local (protocolo iSCSI) e NAS (usando protocolos NFS e CIFS) com ONTAP versão 9.8 ou superior.</block>
@@ -4298,7 +4294,6 @@
   <block id="5e62bf511aa053fcc08329f483488665" category="list-text">Selecione *Storage* &gt; *Fleets* e, em seguida, abra o menu *Systems*.</block>
   <block id="3b173fe4c1bd68bf7dd8db9c524dc8a7" category="list-text">Selecione *Adicionar* para adicionar um sistema, insira os detalhes do sistema e salve o novo sistema selecionando *Adicionar*.</block>
   <block id="650a46b766c48de5003178d3c64c3e35" category="list-text">Selecione *Volumes de backup*.</block>
-  <block id="4f423dab0b2a066d43aa7c2770125156" category="list-text">Se você estiver usando o Backup and Recovery com NetApp Console em implantação local, só poderá adquirir uma licença bring-your-own-license (BYOL).</block>
   <block id="703de1576e07d34f2860aa3e1da40baf" category="list-text">Se você estiver usando o NetApp Console, abra um navegador da web e acesse o <block ref="d6205946f936217747639e85e1340e8f" category="inline-link-rx"></block>.</block>
   <block id="5cb1f0001bf54c75c97113f354e00531" category="list-text">Se você estiver usando a implantação local do NetApp Console, abra um navegador da web e acesse o endereço IP da interface web da sua implantação local do Console.</block>
   <block id="7c55093665daac77f8dd76430cb75dfa" category="inline-link">Configure regras de notificação para alertas na implantação local do NetApp Console</block>
@@ -5981,7 +5976,6 @@
   <block id="35c6cbbf3998c37b5464b77726872855" category="list-text">Se você usa uma licença BYOL com NetApp Console, assine também uma assinatura PAYGO. Se você fizer backup de mais dados do que o permitido pela sua licença BYOL, ou se o prazo da sua licença expirar, o backup continuará por meio da sua assinatura PAYGO de pagamento conforme o uso, sem interrupção do serviço.</block>
   <block id="bc51bfda2e7610cae22ddbdc7886c11c" category="list-text">Adquira um contrato anual em um marketplace de provedores de nuvem. Esta opção se aplica somente ao NetApp Console.</block>
   <block id="38e3b6ba2e12f601ec1a6ae9f709aba8" category="list-text">Assine uma licença de pagamento conforme o uso (PAYGO) em um marketplace de provedor de nuvem. Esta opção se aplica somente ao NetApp Console.</block>
-  <block id="06a064ff4bdcfe862b3eb47c3d8c36dc" category="paragraph">As licenças Bring-your-own da NetApp oferecem termos de 1, 2 ou 3 anos. Você paga apenas pelos dados que protege no storage de objetos, calculados pela capacidade lógica usada (_before_ qualquer eficiência) das cargas de trabalho de origem cujo backup está sendo feito para o storage de objetos. Para volumes do ONTAP, essa capacidade também é conhecida como Front-End Terabytes (FETB). Os dados protegidos apenas com snapshots locais ou replicação para o storage secundário do ONTAP não são contabilizados na sua capacidade licenciada.</block>
   <block id="9f0c29444b852668fe049b40115cdc19" category="summary">Faça login no NetApp Backup and Recovery por meio do NetApp Console ou da implantação local do Console e, em seguida, descubra e gerencie cargas de trabalho como VMware, KVM, Oracle e Kubernetes.</block>
   <block id="af5b92864ee19a6046f44a4dcbeff412" category="summary">Configure os destinos de backup e as permissões do S3 para o NetApp Backup and Recovery.</block>
   <block id="5b0f91c8c1044fb8beeec5b242cbb8f4" category="doc">Configure os destinos de backup para NetApp Backup and Recovery</block>
@@ -6102,7 +6096,6 @@
   <block id="4286a8c7e4e9c0f8c4f56b1706244629" category="paragraph">Uma lista de máquinas virtuais que correspondem aos seus critérios de pesquisa aparece.</block>
   <block id="2e226ededb48365979e733c6298d71d1" category="list-text">Localize na lista a máquina virtual que deseja restaurar e selecione o botão de menu de opções dessa máquina virtual.</block>
   <block id="38e72959cd8fc0a676d1af13c9d5ead7" category="list-text">Selecione o botão de opção correspondente ao snapshot que você deseja restaurar.</block>
-  <block id="5ce7127fbeaed8688a6b51fc4b4a46a1" category="summary">Saiba como o NetApp Backup and Recovery protege as cargas de trabalho do ONTAP, incluindo volumes, bancos de dados, máquinas virtuais e aplicativos Kubernetes, com informações sobre destinos suportados, licenciamento e custos.</block>
   <block id="4dc64963128ba9d5cbabb06f9097b4e0" category="paragraph">O NetApp Backup and Recovery protege suas cargas de trabalho do ONTAP com snapshots locais, replicação e backups em storage de objetos. Saiba quais cargas de trabalho e destinos de backup são compatíveis e como funcionam o licenciamento e os custos.</block>
   <block id="3d1386809818477693c4ea4d06f9fda5" category="list-text">Proteja um banco de dados com uma arquitetura de backup 3-2-1</block>
   <block id="dc873a4b7af5f586bee70a2c7f740079" category="paragraph">A imagem mostra a relação entre os componentes.</block>
@@ -6360,7 +6353,6 @@
   <block id="5ee6a785963193c89bfa43f16cf1e165" category="paragraph">Para obter detalhes sobre a implantação local do NetApp Console, consulte o<block ref="e835725378f44b4c4e32afb093ffbc5e" category="inline-link-rx"></block>.</block>
   <block id="7d044ca02faad5d4a4e7a3b6689c21d9" category="section-title">Aprimoramento de cargas de trabalho do Kubernetes</block>
   <block id="a2b9ddf2f00935d4a0fcd2a956396492" category="paragraph">Nesta versão, o NetApp Backup and Recovery apresenta o seguinte aprimoramento para cargas de trabalho do Kubernetes:</block>
-  <block id="e969e03f44a9ab7c8313029a3a6f165d" category="list-text">*Suporte com disponibilidade geral para recursos isolados*: se você estiver executando o NetApp Backup and Recovery na implantação local do NetApp Console, poderá descobrir, proteger e restaurar recursos do Kubernetes isolados. Esse recurso não está mais em versão prévia e agora está em disponibilidade geral para esta versão.</block>
   <block id="6aa3584ec49d8aec9b2d24e1be9590af" category="list-text">O NetApp Backup and Recovery não oferece suporte à proteção de LUNs do Hyper-V hospedadas em volumes FlexGroup.</block>
   <block id="c29ea94a61f6c135906c8c5e6bf86a8f" category="list-text">O storage de objetos compatível com S3 não é compatível com cargas de trabalho do Hyper-V.</block>
   <block id="78044c50998585c46d7f4ec86d8fc0b2" category="section-title">Limitações de storage de objetos na implantação local do NetApp Console</block>
@@ -6547,4 +6539,91 @@
   <block id="e3a0aa42940e13da105dce48d1f75d1f" category="list-text">Se você implantar o Cloud Volumes ONTAP por meio do <block ref="b4fbd4fcfb9366a7fca23eaabc01d1c7" category="inline-link-macro-rx"></block>, poderá usar essa licença separadamente para a assinatura. Para usar duas licenças, você precisa converter a licença independente do plano Professional para o plano Essentials.</block>
   <block id="77d4801aa37b322c28e9561c542fe147" category="inline-link-macro">NetApp Intelligent Services listado</block>
   <block id="1fbefc370178367e468a62fb56283091" category="list-text">Se você usar o <block ref="33a71e2a13168ffc03b0a673eeef17e3" category="inline-link-macro-rx"></block>, assine por meio dessa listagem e, em seguida<block ref="66edb03f721d828b96c57a65a5d56212" category="inline-link-rx"></block>. Com essa opção, você só pode ter uma licença associada às credenciais da AWS.</block>
+  <block id="b2657a761f8e49e76ff5e50e521838dc" category="list-text">*Suporte com disponibilidade geral para recursos isolados da internet*: se você executar o NetApp Backup and Recovery em uma implantação local do NetApp Console, poderá descobrir, proteger e restaurar recursos do Kubernetes isolados da internet. Esse recurso não está mais em versão prévia e agora está geralmente disponível nesta versão.</block>
+  <block id="fc132b4eb7e61f639b07e53f357963e0" category="list-text">Se você estiver usando o Backup and Recovery com a implantação local do NetApp Console, poderá adquirir apenas uma licença bring-your-own-license (BYOL).</block>
+  <block id="19fa07f9625a000c1851f25f8a719ad6" category="paragraph">As licenças do tipo "traga sua própria licença" da NetApp oferecem períodos de um, dois ou três anos. Você paga apenas pelos dados que protege em storage de objetos, calculados pela capacidade lógica usada (antes de qualquer eficiência) das cargas de trabalho de origem que estão recebendo backup em storage de objetos. Para volumes do ONTAP, essa capacidade também é conhecida como Front-End Terabytes (FETB). Os dados protegidos apenas com snapshots locais ou replicação para o storage secundário do ONTAP não contam para a sua capacidade licenciada.</block>
+  <block id="dd9bd7d1bfd3cb321312193fa6d3b851" category="summary">Migre a proteção das cargas de trabalho do VMware do SnapCenter Plug-in for VMware vSphere para o NetApp Backup and Recovery no NetApp Console ou na implantação local do NetApp Console.</block>
+  <block id="487b228ac1d70fac00a2e6c3d02746a8" category="doc">Migre do SnapCenter Plug-in for VMware para o NetApp Backup and Recovery</block>
+  <block id="a61e6d3e0a3ff69257789aa900047d1e" category="paragraph">Migre a proteção de seus datastores e VMs do VMware do SnapCenter Plug-in for VMware vSphere para o NetApp Backup and Recovery, para que você possa gerenciá-los no NetApp Console ou na implantação local do NetApp Console.</block>
+  <block id="e40aa721c9146b6a597fa5e7c37851ea" category="paragraph">*Função necessária do NetApp Console* superadministrador de backup e recuperação. Saiba mais <block ref="c66026e4383ae9f791b566ffeb2b3bc3" category="inline-link-macro-rx"></block>.</block>
+  <block id="1cc4343c30870187d7a4cc7fe459ce74" category="paragraph">A migração tem duas partes. Primeiro, você importa os metadados do vCenter e do plug-in SnapCenter, o que adiciona o vCenter como não gerenciado. Em seguida, você gerencia o vCenter no NetApp Backup and Recovery, o que migra os recursos dele. Após a migração, você revisa as políticas e os grupos de proteção migrados e retoma a proteção.</block>
+  <block id="5c255fde3029e153295113fd491ab589" category="paragraph">Este procedimento se aplica tanto ao NetApp Console quanto à implantação local do NetApp Console. As diferenças entre os dois são indicadas nas etapas.</block>
+  <block id="1e3c921a3f2e6e04f8933ac0760b8917" category="section-title">O NetApp Console versus a implantação local do Console</block>
+  <block id="9c87ee42c59f56500c35918b3a10e909" category="paragraph">A sequência de importação e gerenciamento é a mesma para ambos os modos de implantação, com as seguintes diferenças:</block>
+  <block id="25812bf456959aa5f28dc570f341a3ba" category="cell">Tópico</block>
+  <block id="fae210aa9f9d8906ee39264d97001f11" category="cell">NetApp Console implantação local</block>
+  <block id="d085ea18fc7f4098981b428c0cb3f758" category="cell">Onde o NetApp Backup and Recovery é executado</block>
+  <block id="4a472ba864803a185d00aa432f0ba60f" category="cell">Em um agente Console e contêineres de serviço separados.</block>
+  <block id="329863ac0b63f1be12a33e09ca0a2791" category="cell">Em um único dispositivo. Os serviços de virtualização são executados juntos nesse dispositivo.</block>
+  <block id="e3a859df2f9508e800b75bbc57669ef2" category="cell">Seleção do agente do console</block>
+  <block id="e657b4ee474964661307ed58da491d13" category="cell">Na página de importação, você seleciona um agente do Console. A página *Inventário* exibe uma coluna *Agentes*.</block>
+  <block id="23514f02a5957b5c95b8771464717ec7" category="cell">Não existe um campo *Agentes* nem uma coluna *Agentes*. O appliance no qual você fez login se conecta diretamente ao plug-in do SnapCenter.</block>
+  <block id="66a0461d2d8cd670baf00d1c2bb16adb" category="cell">Conectividade de rede</block>
+  <block id="11821c7f3e90160f7430bbc9ab0e5fc3" category="cell">O agente do Console deve ser capaz de acessar o SnapCenter Plug-in e o vCenter.</block>
+  <block id="69d4391a5ebde1fd24ef5ee55ac7dc75" category="cell">O dispositivo de implantação local do NetApp Console deve ser capaz de acessar o SnapCenter Plug-in e o vCenter.</block>
+  <block id="21446ac2688672302d618d654c7ee5c8" category="section-title">O que migra</block>
+  <block id="a530be92a776a5bc14c7b934a6efaddb" category="paragraph">Ao gerenciar o vCenter importado, o NetApp Backup and Recovery faz o seguinte:</block>
+  <block id="5cfc8544ec0cb28722ba8db3c201178c" category="list-text">Cria um grupo de proteção para cada grupo de recursos no SnapCenter Plug-in.</block>
+  <block id="04e4f51cc95606d2c2acfd64115c6f57" category="list-text">Cria políticas do NetApp Backup and Recovery a partir das políticas e dos agendamentos do SnapCenter Plug-in. Por exemplo, uma política primária no SnapCenter Plug-in se torna uma política de snapshot local.</block>
+  <block id="254e3eda45e688f8306aa7bc9acaf0cb" category="list-text">Migra os metadados de backup como estão. A lista de backups pode mostrar mais backups do que os que existem atualmente na nuvem. A retenção na nuvem remove as entradas extras posteriormente. Você pode restaurar a partir da nuvem, desde que o backup exista no local na nuvem.</block>
+  <block id="f9876ae7145596ac4d5a977b1d84ce76" category="list-text">Coloca os grupos de recursos no Plug-in do SnapCenter em modo de manutenção. Isso pausa a criação de snapshots e as transferências de backup do plug-in.</block>
+  <block id="958dd0d5db63760e3b7043e75020d1ce" category="list-text">Cria as novas políticas e os grupos de proteção em estado suspenso.</block>
+  <block id="d445bcb5fa4c2e6d04002e42abed66e2" category="paragraph">Analise os requisitos e as limitações antes de migrar.</block>
+  <block id="6b4891455c41cc75515b452b67fcd581" category="list-text">Adicione o sistema de storage primário e, se você usar um, o sistema de storage secundário ao NetApp Console ou à implantação local do NetApp Console. Isso permite que o NetApp Backup and Recovery descubra os datastores e as VMs no vCenter. Se você importar imediatamente após adicionar um sistema de storage, a importação poderá falhar. Aguarde alguns minutos antes de importar. Consulte <block ref="29f325191bf25e28eb924274ef794dd1" category="inline-link-macro-rx"></block>.</block>
+  <block id="afd74d1e62d3a21d3de0fbe898856403" category="list-text">Habilite o SSH no dispositivo virtual do plug-in SnapCenter e verifique se você consegue se conectar a ele.</block>
+  <block id="16925d4e823f06f499df6ad9bf92b1a8" category="list-text">Tenha as seguintes informações disponíveis:</block>
+  <block id="11b117637e9333c9167807aad1fddb56" category="list-text">O endereço IP e o número da porta do SnapCenter Plug-in for VMware vSphere. A porta padrão é 8144 a menos que sua implementação use uma porta diferente.</block>
+  <block id="3dd91db38fa22fa9ceedae835c99c5d0" category="list-text">O nome de usuário e a senha que você criou ao implantar o OVA</block>
+  <block id="27ce243a1a9da8383d3402200afce321" category="list-text">A senha SSH para o usuário raiz do plug-in</block>
+  <block id="d6ae36dae2eb4878874fd6a865c792af" category="list-text">O FQDN ou endereço IP do vCenter, o número da porta, o nome de usuário e a senha</block>
+  <block id="d8e9e1664c776f08ef358e9ffbd94a74" category="list-text">Certifique-se de que cada grupo de recursos que você deseja migrar tenha uma política. A migração é bloqueada para um grupo de recursos que não tenha uma política.</block>
+  <block id="132202101d44377a7aebd0bce2fa3091" category="list-text">Se você usar a implantação local do NetApp Console, certifique-se de que o dispositivo da implantação local do NetApp Console consiga acessar o SnapCenter Plug-in e o vCenter pela rede. A implantação local do NetApp Console não usa um agente do Console.</block>
+  <block id="f2cab6805d2777bf6e7fd1c2fa2e4815" category="list-text">Não é necessário atualizar o SnapCenter Plug-in antes de migrar.</block>
+  <block id="e646e16bee8b32e6ea29e30d01970a6c" category="list-title">Limitações</block>
+  <block id="d7d7800793f8b9ff0aea83a8fcedacb0" category="list-text">Você pode migrar apenas um SnapCenter Plug-in por vez. Se uma migração já estiver em andamento, o NetApp Backup and Recovery exibe uma mensagem.</block>
+  <block id="7a506d448eec7c773ea444c55ce62dee" category="list-text">O NetApp Backup and Recovery detecta o VMware vCenter, mas não detecta vVols nem VMs em vVols.</block>
+  <block id="c8d5b1a417ca12b56b12b92ddf81d74a" category="list-text">Pastas e tags em grupos de recursos não são migradas.</block>
+  <block id="0b945a10f83e5e1e6306231bac680f45" category="list-text">Os pre-scripts e post-scripts não migram.</block>
+  <block id="e8a6f2b8898d9867a8e8244a753e9697" category="list-text">A migração de sistemas de storage não é suportada.</block>
+  <block id="f39230cd49d967165d2354f642d31f8a" category="list-text">Não é possível migrar de volta do NetApp Backup and Recovery. Para retornar ao SnapCenter Plug-in, desproteja o grupo de proteção no NetApp Backup and Recovery e, em seguida, retome o grupo de recursos no SnapCenter Plug-in.</block>
+  <block id="3cc56f74cd3a2e60b3752d25b12af03a" category="list-text">Após a migração, as operações sob demanda permanecem disponíveis no plug-in do SnapCenter, mas não são suportadas.</block>
+  <block id="47f1aeaffc5f05fdb4cc09c2dc997276" category="section-title">Importe os metadados do plug-in do vCenter e do SnapCenter</block>
+  <block id="5aef50305907671db77a3b23e448504a" category="paragraph">Importe o vCenter e o SnapCenter Plug-in para que o NetApp Backup and Recovery possa adicionar o vCenter como não gerenciado.</block>
+  <block id="ca5608e1a22f66984643020958b6221e" category="list-text">Selecione *Importar de SnapCenter* &gt; *Importar de SnapCenter*.</block>
+  <block id="98d7802b736628530456f07f6cc6c4ae" category="list-text">No campo *Importar de*, selecione *o SnapCenter Plug-in for VMware (SCV)*.</block>
+  <block id="3ba063cb55cfe55f8c0a280d0e08b91e" category="list-text">Insira as credenciais do host do SnapCenter Plug-in for VMware:</block>
+  <block id="97c4fc0d1f7f348f55a853b632319473" category="list-text">*Número da porta*: insira o número da porta para o plug-in.</block>
+  <block id="3d857fa7ac2a308c4b52f78b6d493264" category="list-text">*Nome de usuário* e *Senha*: insira o nome de usuário e a senha que você criou durante a implantação do OVA.</block>
+  <block id="b9a3075d9f7059b9c6a5605791fbd857" category="list-text">*Senha SSH*: Digite a senha SSH para o usuário raiz.</block>
+  <block id="bef454b8981ead9074dd1c57065b34c1" category="list-text">*Agentes*: selecione o agente do Console que você usa com o plug-in. Este campo se aplica somente ao NetApp Console. A implantação local do NetApp Console não usa um agente do Console.</block>
+  <block id="f1c2c59fa77c303000270cf46513583e" category="list-text">Insira as credenciais do VMware vCenter:</block>
+  <block id="a4c139c4980d2f0a531d4c4dc4698006" category="list-text">*Credenciais existentes*: selecione o nome das credenciais que você já adicionou.</block>
+  <block id="d94a1e4fbba5b48b3babc10108907192" category="list-text">*Adicionar novas credenciais*: insira um nome para as credenciais, o endereço IP ou nome do host do vCenter, o nome de usuário e a senha do vCenter e o número da porta do vCenter.</block>
+  <block id="8d89b9a002995e268661578d64c7166f" category="paragraph">O vCenter aparece na página *Inventário* com o status "Não gerenciado". O NetApp Backup and Recovery ainda não assumiu a proteção.</block>
+  <block id="cd41a8535c47861b0c36a1a6d2cf72b9" category="paragraph">Se a validação da importação falhar, o NetApp Backup and Recovery não adicionará o vCenter, e o vCenter não aparecerá na página *Inventory*. Verifique as informações que você inseriu e execute a importação novamente.</block>
+  <block id="d327b6ed9a287956629ca2107b5b9648" category="admonition">Se você esquecer a senha de administrador do plug-in, poderá redefini-la no console de manutenção do dispositivo virtual do SnapCenter Plug-in. Selecione *Configuração do aplicativo* &gt; *Alterar nome de usuário e senha para fazer login na interface do usuário do SCV*.</block>
+  <block id="71c58e6ea1893d8c7ba14b118b909452" category="section-title">Gerencie o vCenter no NetApp Backup and Recovery</block>
+  <block id="628c54a1efa8badd87d92bc2067b9997" category="paragraph">Gerencie o vCenter importado para migrar seus grupos de recursos, políticas e snapshots. Depois que você gerenciar o vCenter, não gerenciará mais esses recursos no SnapCenter Plug-in. O NetApp Backup and Recovery migra todo o vCenter em uma única operação.</block>
+  <block id="3df92245ea9893d90d77ee5c861506ee" category="list-text">Selecione o vCenter importado que tenha o status "Não gerenciado".</block>
+  <block id="74e6b7e054434eec62f7dfb3b1eb5230" category="list-text">Na página da carga de trabalho, selecione o ícone Ações <block ref="2137b8853c2ddb346939b7d46bf562c2" category="inline-image-macro-rx" type="image"></block> &gt; *Gerenciar* para abrir a página *Gerenciar vCenter*.</block>
+  <block id="6cae3e4721ba7d6166fa60485e002cd6" category="admonition">Se você continuar, os agendamentos do SnapCenter Plug-in para este vCenter serão interrompidos, e o NetApp Backup and Recovery gerenciará o vCenter de agora em diante.</block>
+  <block id="23f5af8cd972bb4ac3286775efbc0bae" category="list-text">Selecione a caixa de seleção *Deseja continuar com a migração?* e em seguida selecione *Manage*.</block>
+  <block id="ab4d9baea2e11d02f6694b45211cb86f" category="paragraph">O NetApp Backup and Recovery inicia uma tarefa de migração para o vCenter. Quando a migração for concluída, a página *Inventário* mostra o vCenter com o status "Managed", e os recursos migrados aparecem no inventário. Após a migração, os backups agendados do SnapCenter Plug-in não são mais executados, e o NetApp Backup and Recovery gerencia o vCenter.</block>
+  <block id="81dd7c1661397eb392ed0f7dc9834746" category="inline-xref">importar os metadados do vCenter e do plug-in SnapCenter</block>
+  <block id="46f2ca85e65c03172fa01555249ac7a3" category="paragraph">Se a migração falhar, remova o vCenter da página *Inventário* do NetApp Backup and Recovery e então <block ref="015aca96ec4adf227d80774b11cf2241" category="inline-xref-macro-rx"></block> novamente.</block>
+  <block id="b80baefd11f66f52580eeddf07229ec9" category="admonition">Se a operação *Gerenciar* falhar porque a credencial do SnapCenter Plug-in está ausente, importe o SnapCenter Plug-in novamente e, em seguida, gerencie o vCenter.</block>
+  <block id="4e17d5d1e852892aa67f8ea2ed79d246" category="section-title">Analise as políticas migradas e os grupos de proteção</block>
+  <block id="a0ed2d984ee649537e5c7ce07bd10979" category="paragraph">Após a migração, as novas políticas e grupos de proteção não incluem um local na nuvem, e os grupos de proteção ficam suspensos. Revise e atualize-os para que o NetApp Backup and Recovery possa proteger suas VMs e datastores.</block>
+  <block id="f45bad6b9416d8702fe0dfbe86a20ea5" category="list-text">Analise as políticas migradas. Para cada política para a qual você deseja fazer backup para o storage de objetos, edite a política e adicione a localização na nuvem. Consulte <block ref="7c936491df2c882e629896f82efc3cc0" category="inline-link-macro-rx"></block>.</block>
+  <block id="c8edd6a548521cf405a99846b7298d3f" category="list-text">Analise os grupos de proteção migrados. Consulte <block ref="df0b81aabffcbd5876055a90a428c0c1" category="inline-link-macro-rx"></block>.</block>
+  <block id="5b690a153f302acaaea1a552ffddb0d9" category="list-text">Retome cada grupo de proteção que você deseja que o NetApp Backup and Recovery proteja. Consulte <block ref="c19be2332cbc7e480cbfb601ccf92ad9" category="inline-link-macro-rx"></block>.</block>
+  <block id="fc05c96cf096433f9e8e6f18cc9ea9f3" category="paragraph">Os grupos de proteção mudam para o status "Protegido" e o NetApp Backup and Recovery executa os backups agendados.</block>
+  <block id="a69f07b0e2a42167f660b8490f082289" category="section-title">Limpe o SnapCenter Plug-in</block>
+  <block id="45dae886921688d7b000caf8e292ec6d" category="paragraph">Depois que você verificar que seus fluxos de trabalho de backup e restauração funcionam no NetApp Backup and Recovery, remova o dispositivo virtual do SnapCenter Plug-in para evitar o gerenciamento duplicado dos mesmos recursos.</block>
+  <block id="3f885cee22bc38cbd72b262005f9bba4" category="summary">Saiba como o NetApp Backup and Recovery protege volumes do ONTAP, bancos de dados, máquinas virtuais e aplicativos Kubernetes, incluindo destinos compatíveis, licenciamento e custos.</block>
+  <block id="81afbb2688282cb667678360e230fe5a" category="paragraph">Use o NetApp Backup and Recovery para proteger e recuperar essas cargas de trabalho:</block>
+  <block id="98c4f67449d74aa961c9b1f60e7a642b" category="paragraph">O NetApp Backup and Recovery protege estes tipos de cargas de trabalho:</block>
+  <block id="7e0a51f9100593bc943822d537f82125" category="paragraph">Compreender esses termos ajuda você a proteger suas cargas de trabalho.</block>
+  <block id="7e81f93dd4772044d9c444ab08c6e79a" category="list-text">*Carga de trabalho*: uma carga de trabalho no NetApp Backup and Recovery pode incluir volumes do ONTAP; instâncias e bancos de dados do Microsoft SQL Server; VMs e datastores do VMware; ou clusters e aplicativos do Kubernetes.</block>
+  <block id="22003a3c29c76943115ed25ac74d7c92" category="sidebar">Migre do SnapCenter Plug-in for VMware</block>
 </blocks>
